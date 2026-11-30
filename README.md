@@ -1,6 +1,4 @@
 # git_dars
 
-Git darslari boshlandi!
-
-Birinchi commit
-README yangilandi
+ main, boss, admin
+main, boss, admin
